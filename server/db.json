@@ -1,0 +1,80 @@
+{
+  "plots": [
+    {
+      "id": 1,
+      "name": "Urban Garden A",
+      "location": "Lima",
+      "hectares": 0.5,
+      "monitoringStartDate": "2025-10-01"
+    },
+    {
+      "id": 2,
+      "name": "Green Roof B",
+      "location": "Miraflores",
+      "hectares": 0.3,
+      "monitoringStartDate": "2025-11-01"
+    },
+    {
+      "id": 3,
+      "name": "Community Farm C",
+      "location": "San Borja",
+      "hectares": 1.2,
+      "monitoringStartDate": "2025-09-15"
+    },
+    {
+      "id": 4,
+      "name": "Hydroponic Lab D",
+      "location": "La Molina",
+      "hectares": 0.8,
+      "monitoringStartDate": "2025-10-20"
+    },
+    {
+      "id": 5,
+      "name": "Vertical Farm E",
+      "location": "Callao",
+      "hectares": 0.6,
+      "monitoringStartDate": "2025-08-30"
+    },
+    {
+      "id": 6,
+      "name": "Terrace Grow F",
+      "location": "Surco",
+      "hectares": 0.4,
+      "monitoringStartDate": "2025-10-10"
+    }
+  ],
+  "inspections": [
+    {
+      "id": 1,
+      "plotId": 3,
+      "observations": "Signs of pest activity",
+      "recommendedActions": "Apply organic pesticide",
+      "cropStatus": "Warning",
+      "inspectionDate": "2025-10-15"
+    },
+    {
+      "id": 2,
+      "plotId": 5,
+      "observations": "Healthy growth observed",
+      "recommendedActions": "Continue current irrigation",
+      "cropStatus": "Good",
+      "inspectionDate": "2025-10-12"
+    },
+    {
+      "id": 3,
+      "plotId": 1,
+      "observations": "Wilting leaves detected",
+      "recommendedActions": "Increase watering frequency",
+      "cropStatus": "Critical",
+      "inspectionDate": "2025-10-16"
+    },
+    {
+      "id": 4,
+      "plotId": 6,
+      "observations": "Fungal spots on stems",
+      "recommendedActions": "Apply antifungal treatment",
+      "cropStatus": "Warning",
+      "inspectionDate": "2025-10-17"
+    }
+  ]
+}
